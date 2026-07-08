@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Arduino / build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
